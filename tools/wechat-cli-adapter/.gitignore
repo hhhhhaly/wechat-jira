@@ -1,0 +1,4 @@
+all_keys.json
+**/wechat-passphrase.json
+__pycache__/
+.DS_Store

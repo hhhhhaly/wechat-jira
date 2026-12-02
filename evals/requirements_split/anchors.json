@@ -1,0 +1,35 @@
+{
+ "must_exist_standalone": [
+  {
+   "keyword": "440-10136",
+   "topic": "440-10136 上传成功 PDA 无任务"
+  },
+  {
+   "keyword": "Order number",
+   "topic": "PDA 任务编号与接口 Order number 无关联"
+  },
+  {
+   "keyword": "RCS",
+   "topic": "SAP/RCS 货架位置同步异常"
+  },
+  {
+   "keyword": "交单报错",
+   "topic": "频繁交单报错排查/会议"
+  },
+  {
+   "keyword": "按工厂",
+   "topic": "转库任务按工厂分流显示"
+  }
+ ],
+ "must_not_coexist_in_one_description": [
+  [
+   "440-10136",
+   "Order number"
+  ]
+ ],
+ "hard_rules": {
+  "no_pipe_concatenation": true,
+  "ticket_number_strictly_time_ordered": true,
+  "first_reported_lte_last_activity": true
+ }
+}

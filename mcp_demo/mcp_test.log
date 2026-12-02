@@ -1,0 +1,2 @@
+2026-10-19 15:22:42,669 [mcp] INFO MCP requirement-dedup server 启动，db=sqlite:///./wechat_requirements.db
+2026-10-19 15:22:42.951 python[7738:524293] 2026-10-19 15:22:42.951301 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier

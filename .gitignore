@@ -1,0 +1,30 @@
+# 运行环境与依赖
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 敏感配置（含 API 密钥）
+.env
+
+# 数据库（客户数据，不入库）
+*.db
+*.db-shm
+*.db-wal
+
+# 运行数据与日志
+logs/
+wechatauto_logs/
+tmp/
+output/
+report_assets/
+storage/
+recovery_20261022/
+.cache/
+
+# 自包含 Python 运行时（uv 安装副本，供 .venv 引用，避免外部路径失效）
+.tools/
+# 已损坏的旧虚拟环境备份（2026-11-05）
+.venv.broken-20261105/
+
+.DS_Store
